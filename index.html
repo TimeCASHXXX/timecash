@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TimeCash — work hours and earnings tracker</title>
+<meta name="claude:search" content="Landing page for TimeCash, a free work-hours and earnings tracker app for Android and Telegram. Shows real app screens: a calendar of shifts, a list of shifts, finances, trade and debts. Light, clean product page with phone mockups and buttons to open the app in Telegram.">
+<meta name="description" content="Track your shifts, see what every hour earns, and keep your income, expenses, trade and debts in one simple app. Free, in 6 languages.">
+<link rel="icon" href="img/icon.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f5f7;--card:#fff;--ink:#15181d;--muted:#5b6270;--line:#e3e6ea;--accent:#2563eb;--accent-ink:#1d4ed8;--green:#15803d;--soft:#eaf0fe}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;letter-spacing:-.025em;margin:0}
+a{color:var(--accent)}
+img{display:block;max-width:100%}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:14px;font-weight:600;font-size:16px;text-decoration:none;border:0;cursor:pointer}
+.btn svg{width:20px;height:20px}
+.btn.primary{background:var(--accent);color:#fff}
+.btn.primary:hover{background:var(--accent-ink)}
+.btn.ghost{background:var(--card);color:var(--ink);box-shadow:inset 0 0 0 1px var(--line)}
+.btn.ghost[aria-disabled=true]{color:var(--muted);cursor:default}
+.phone{border-radius:38px;background:#111418;padding:9px;box-shadow:0 30px 60px -20px rgba(21,24,29,.35),0 8px 20px -8px rgba(21,24,29,.2)}
+.phone img{border-radius:30px;width:100%;height:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:10;background:rgba(244,245,247,.9);backdrop-filter:blur(10px);border-bottom:1px solid transparent}
+nav .wrap{display:flex;align-items:center;gap:20px;height:68px}
+.brand{display:flex;align-items:center;gap:10px;font-family:"Inter Tight",sans-serif;font-weight:800;font-size:20px;color:var(--ink);text-decoration:none;margin-right:auto}
+.brand img{width:34px;height:34px;border-radius:9px}
+nav .links a{color:var(--muted);text-decoration:none;font-weight:500;font-size:15px;margin-left:18px}
+nav .links a:hover{color:var(--ink)}
+nav .btn{min-height:42px;padding:0 16px;font-size:15px}
+@media(max-width:720px){nav .links{display:none}}
+</style>
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="img/icon.webp" alt="" width="34" height="34">TimeCash</a>
+    <div class="links"><a href="#features">Features</a><a href="#how">How it works</a></div>
+    <a class="btn primary" href="https://t.me/TimeCashAppBot?startapp">Open app</a>
+  </div>
+</nav>
+
+<style>
+.hero{padding:56px 0 64px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:48px;align-items:center}
+.hero h1{font-size:clamp(40px,6vw,68px);line-height:1.02;font-weight:800}
+.hero h1 span{color:var(--accent)}
+.hero p.lead{font-size:20px;color:var(--muted);margin:20px 0 28px;max-width:34ch}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.note{margin-top:16px;font-size:14px;color:var(--muted)}
+.duo{position:relative;height:680px}
+.duo .phone{position:absolute;width:300px}
+.duo .a{left:4%;top:0;transform:rotate(-4deg)}
+.duo .b{right:2%;top:70px;transform:rotate(4deg)}
+.chip{position:absolute;background:var(--card);border-radius:14px;padding:10px 14px;font-weight:600;font-size:15px;box-shadow:0 12px 30px -12px rgba(21,24,29,.3);display:flex;align-items:center;gap:8px}
+.chip b{color:var(--green)}
+.chip.c1{left:-2%;bottom:70px}
+.chip.c2{right:0;top:12px}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr}.duo{height:540px;max-width:520px;margin:0 auto;width:100%}.duo .phone{width:250px}}
+@media(max-width:520px){.duo{height:440px}.duo .phone{width:200px}.chip{font-size:13px}}
+</style>
+<header class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <h1>Know what every hour is <span>worth.</span></h1>
+      <p class="lead">TimeCash logs your shifts, turns them into earnings and keeps your money in one simple app.</p>
+      <div class="cta">
+        <a class="btn primary" href="https://t.me/TimeCashAppBot?startapp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.3 18.7 19.5c-.2 1-.9 1.3-1.7.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.3-.1-.5-.6-.2L6.5 13.3 1.8 11.8c-1-.3-1-1 .2-1.5L20.5 3.2c.9-.3 1.6.2 1.4 1.1z"/></svg>Open in Telegram</a>
+        <span class="btn ghost" aria-disabled="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.6 2.3 13.4 12l-9.8 9.7c-.4-.2-.6-.6-.6-1.1V3.4c0-.5.2-.9.6-1.1zm11 10.9 2.6 2.6-11.5 6.6 8.9-9.2zm3.9-3.8 2.7 1.6c.8.5.8 1.6 0 2l-2.7 1.6-2.9-2.6 2.9-2.6zM5.7 1.6l11.5 6.6-2.6 2.6-8.9-9.2z"/></svg>Google Play · soon</span>
+      </div>
+      <p class="note">Free · No sign-up · 6 languages</p>
+    </div>
+    <div class="duo" aria-label="TimeCash app screens">
+      <div class="phone a"><img src="img/cal.webp" alt="Month calendar of worked hours" width="780" height="1688"></div>
+      <div class="phone b"><img src="img/day.webp" alt="Logging a shift with arrival, departure and break" width="780" height="1688"></div>
+      <div class="chip c1">Today <b>+123.25 €</b></div>
+      <div class="chip c2">73 h this month</div>
+    </div>
+  </div>
+</header>
+
+<style>
+.points{padding:24px 0 8px}
+.points .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.pt{background:var(--card);border-radius:20px;padding:24px}
+.pt .ic{width:44px;height:44px;border-radius:12px;background:var(--soft);color:var(--accent);display:flex;align-items:center;justify-content:center;margin-bottom:14px}
+.pt .ic svg{width:24px;height:24px}
+.pt h3{font-size:20px;margin-bottom:6px}
+.pt p{margin:0;color:var(--muted);font-size:16px}
+@media(max-width:820px){.points .wrap{grid-template-columns:1fr}}
+</style>
+<section class="points">
+  <div class="wrap">
+    <div class="pt"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><h3>Log a shift in seconds</h3><p>Tap a day, enter when you came and left, add a break. Hours add up by themselves.</p></div>
+    <div class="pt"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v20M17 6H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div><h3>See your earnings live</h3><p>Set your hourly rate and every shift shows what it paid. A new rate starts from the date you choose.</p></div>
+    <div class="pt"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18M16 15h2"/></svg></div><h3>All your money in one place</h3><p>Income, expenses, savings, side-trade profit and debts — month by month.</p></div>
+  </div>
+</section>
+
+<style>
+.feat{padding:72px 0 24px}
+.feat .head{text-align:center;max-width:720px;margin:0 auto 48px}
+.feat .head h2{font-size:clamp(32px,4.4vw,48px);line-height:1.05}
+.feat .head p{color:var(--muted);font-size:19px;margin:14px 0 0}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center;margin-bottom:72px}
+.row .phone{width:290px;margin:0 auto}
+.row.flip .media{order:2}
+.row h3{font-size:clamp(28px,3.4vw,38px);line-height:1.08;margin-bottom:14px}
+.row p{color:var(--muted);margin:0 0 16px;font-size:18px}
+.row ul{margin:0;padding:0;list-style:none}
+.row li{padding:10px 0;border-top:1px solid var(--line);display:flex;gap:10px;font-size:16px}
+.row li::before{content:"";flex:none;width:8px;height:8px;border-radius:4px;background:var(--accent);margin-top:9px}
+@media(max-width:820px){.row{grid-template-columns:1fr;gap:28px}.row.flip .media{order:0}.row .phone{width:250px}}
+</style>
+<section class="feat" id="features">
+  <div class="wrap">
+    <div class="head"><h2>Simple enough for every day</h2><p>Built for people paid by the hour: shift workers, freelancers, students with a side job.</p></div>
+
+    <div class="row">
+      <div class="media"><div class="phone"><img src="img/list.webp" alt="List of shifts with times, breaks and earnings" width="780" height="1688"></div></div>
+      <div>
+        <h3>Your month at a glance</h3>
+        <p>Switch between a calendar, a list of shifts and a yearly summary. Hours, earnings and your monthly goal are always on top.</p>
+        <ul><li>Calendar, list and year view</li><li>Monthly hours goal with progress</li><li>Notes for every day</li></ul>
+      </div>
+    </div>
+
+    <div class="row flip">
+      <div class="media"><div class="phone"><img src="img/fin.webp" alt="Finances screen with income, expenses and savings" width="780" height="1688"></div></div>
+      <div>
+        <h3>Finances without spreadsheets</h3>
+        <p>Add income and expenses in two taps and see the difference for the month. Put money aside and watch it grow.</p>
+        <ul><li>Income, expenses and savings</li><li>Spending by category</li><li>Monthly balance at the top</li></ul>
+      </div>
+    </div>
+
+    <div class="row">
+      <div class="media"><div class="phone"><img src="img/trade.webp" alt="Trade screen with revenue, costs and net profit" width="780" height="1688"></div></div>
+      <div>
+        <h3>Side hustle and debts, too</h3>
+        <p>Selling things on the side? TimeCash counts purchase, delivery and ad costs and shows your real profit. Debts show who owes whom and when it is due.</p>
+        <ul><li>Net profit and margin per sale</li><li>Money owed to you and by you</li><li>Due dates, mark debts as paid</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.extras{padding:8px 0 72px}
+.extras .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.ex{background:var(--card);border-radius:18px;padding:20px}
+.ex b{display:block;font-family:"Inter Tight",sans-serif;font-size:18px;margin-bottom:4px}
+.ex span{color:var(--muted);font-size:15px}
+@media(max-width:900px){.extras .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.extras .wrap{grid-template-columns:1fr}}
+</style>
+<section class="extras">
+  <div class="wrap">
+    <div class="ex"><b>6 languages</b><span>English, Ukrainian, Czech, Slovak, Polish, Russian</span></div>
+    <div class="ex"><b>Light and dark</b><span>Plus your own accent colour</span></div>
+    <div class="ex"><b>Export</b><span>CSV and PDF reports on Android</span></div>
+    <div class="ex"><b>Your data stays yours</b><span>No account. On Android it stays on your phone; in Telegram it syncs through your Telegram account</span></div>
+  </div>
+</section>
+
+<style>
+.how{background:var(--card);padding:72px 0}
+.how h2{font-size:clamp(32px,4.4vw,48px);text-align:center;margin-bottom:40px}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;counter-reset:s}
+.step{background:var(--bg);border-radius:20px;padding:26px;counter-increment:s}
+.step::before{content:counter(s);display:flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:20px;background:var(--accent);color:#fff;font-weight:700;margin-bottom:14px}
+.step h3{font-size:20px;margin-bottom:6px}
+.step p{margin:0;color:var(--muted);font-size:16px}
+@media(max-width:820px){.steps{grid-template-columns:1fr}}
+</style>
+<section class="how" id="how">
+  <div class="wrap">
+    <h2>Three steps, that's it</h2>
+    <div class="steps">
+      <div class="step"><h3>Open TimeCash</h3><p>In Telegram, one tap — nothing to install. Android version coming to Google Play.</p></div>
+      <div class="step"><h3>Set your rate</h3><p>Enter what you earn per hour and, if you like, a monthly hours goal.</p></div>
+      <div class="step"><h3>Log your shifts</h3><p>Tap a day, enter start and end. Your hours and earnings update instantly.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.final{padding:72px 0}
+.final .box{background:var(--accent);color:#fff;border-radius:28px;padding:56px 32px;text-align:center}
+.final h2{font-size:clamp(32px,4.6vw,52px);line-height:1.05}
+.final p{color:#dbe6ff;font-size:19px;margin:14px 0 28px}
+.final .btn.primary{background:#fff;color:var(--accent)}
+.final .btn.primary:hover{background:#eef3ff}
+footer{padding:0 0 40px;color:var(--muted);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between;border-top:1px solid var(--line);padding-top:24px}
+footer a{color:var(--muted)}
+</style>
+<section class="final">
+  <div class="wrap">
+    <div class="box">
+      <h2>Every hour counts. Count them.</h2>
+      <p>Start tracking your time and money today — free.</p>
+      <a class="btn primary" href="https://t.me/TimeCashAppBot?startapp">Open TimeCash in Telegram</a>
+    </div>
+  </div>
+</section>
+<footer>
+  <div class="wrap">
+    <span>© 2026 TimeCash</span>
+    <span><a href="https://timecashxxx.github.io/timecash-privacy/">Privacy policy</a> · <a href="https://t.me/TimeCashAppBot">@TimeCashAppBot</a></span>
+  </div>
+</footer>
+
+</body>
+</html>
